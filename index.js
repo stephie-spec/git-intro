@@ -1,1 +1,1 @@
-console.log("This is the login")
+console.log("This is the register feature")
